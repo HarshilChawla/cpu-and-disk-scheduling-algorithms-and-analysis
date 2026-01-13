@@ -1,0 +1,9 @@
+STEPS TO SETUP AND INSTALL :-
+
+1. UNZIP THE 'project.zip' folder
+2. NAVIGATE TO THE ROOT FOLDER AND SETUP VIRTUAL ENVIRONMENT IN THE ROOT
+3. ACTIVATE THE VENV
+4. DOWNLOAD THE REQUIREMENTS USING:
+    'pip install -r requirements.txt'
+5. RUN THE MAIN_MENU FILE:
+    'python results/main_menu.py'
